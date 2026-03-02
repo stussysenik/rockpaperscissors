@@ -1,19 +1,23 @@
-# Rock Paper Scissors ✂️
+<div align="center">
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/14e35872-7271-4392-b919-38dc1bcd0329/deploy-status)](https://app.netlify.com/sites/areyoubored/deploys)
+# Rockpaperscissors
 
-A simple rock paper scissors game that can be played [here](https://areyoubored.netlify.app/)
+https://areyoubored.netlify.app/
 
-## Purpose
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
 
-Understand the core functionality by creating concise logic for this well-known game
+[Live Demo](https://areyoubored.netlify.app/)
 
-### Built with:
+</div>
 
-* Javascript, HTML, Sass
+---
 
-### Possible improvements
-1. Create animations for hand, rock, scissors showing
-2. Add sounds and background music
-3. Break out of never ending scenario
-4. Simplify JS code
+## Quick Start
+
+```bash
+git clone https://github.com/stussysenik/rockpaperscissors.git
+cd rockpaperscissors
+npm install
+npm run dev
+```
